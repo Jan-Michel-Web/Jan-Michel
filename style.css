@@ -32,6 +32,14 @@
     --narrow: var(--container);
 }
 
+/* Give large desktop displays a wider canvas while preserving laptop and mobile layouts. */
+@media (min-width: 1440px) {
+    :root {
+        --container: 1480px;
+        --narrow: 1240px;
+    }
+}
+
 * {
     box-sizing: border-box;
 }
