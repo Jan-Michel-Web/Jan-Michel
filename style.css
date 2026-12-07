@@ -172,6 +172,46 @@ button:focus-visible {
     gap: 32px;
 }
 
+.header-brand-group {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 12px;
+}
+
+.language-toggle {
+    display: inline-flex;
+    width: 42px;
+    height: 38px;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    color: var(--text);
+    cursor: pointer;
+    transition: transform 160ms ease, border-color 160ms ease, background-color 160ms ease, box-shadow 160ms ease;
+}
+
+.language-toggle:hover {
+    transform: translateY(-1px);
+    border-color: #b7c9ed;
+    background: var(--surface-blue);
+    box-shadow: var(--shadow-sm);
+}
+
+.language-toggle:active {
+    transform: translateY(0);
+}
+
+.language-flag {
+    display: block;
+    font-size: 1.55rem;
+    line-height: 1;
+}
+
 .brand {
     display: inline-flex;
     flex: 0 0 auto;
@@ -1265,6 +1305,10 @@ button:focus-visible {
         justify-content: flex-start;
         gap: 8px;
         padding-block: 11px 12px;
+    }
+
+    .header-brand-group {
+        align-self: flex-start;
     }
 
     .brand {
