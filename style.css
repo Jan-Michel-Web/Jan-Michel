@@ -36,7 +36,7 @@
 @media (min-width: 1440px) {
     :root {
         --container: 1480px;
-        --narrow: 1240px;
+        --narrow: var(--container);
     }
 }
 
