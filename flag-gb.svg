@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 30" role="img" aria-label="Flag of the United Kingdom">
+  <rect width="60" height="30" fill="#012169"/>
+  <path d="M0 0 L6.7 0 L60 26.65 L60 30 L53.3 30 L0 3.35 Z" fill="#ffffff"/>
+  <path d="M60 0 L53.3 0 L0 26.65 L0 30 L6.7 30 L60 3.35 Z" fill="#ffffff"/>
+  <path d="M0 0 L2.8 0 L60 28.6 L60 30 L57.2 30 L0 1.4 Z" fill="#c8102e"/>
+  <path d="M60 0 L57.2 0 L0 28.6 L0 30 L2.8 30 L60 1.4 Z" fill="#c8102e"/>
+  <path d="M24 0 H36 V9 H60 V21 H36 V30 H24 V21 H0 V9 H24 Z" fill="#ffffff"/>
+  <path d="M27 0 H33 V12 H60 V18 H33 V30 H27 V18 H0 V12 H27 Z" fill="#c8102e"/>
+</svg>
