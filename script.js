@@ -227,7 +227,7 @@
                 ? '<img class="language-flag" src="flag-gb.svg" alt="" width="24" height="16">'
                 : '<img class="language-flag" src="flag-cz.svg" alt="" width="24" height="16">';
 
-            const label = useCzech ? "Přepnout do angličtiny" : "Zobrazit web v češtině";
+            const label = useCzech ? "View the website in English" : "Zobrazit web v češtině";
             languageToggle.setAttribute("aria-label", label);
             languageToggle.title = label;
         }
