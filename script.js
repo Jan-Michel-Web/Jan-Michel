@@ -64,9 +64,9 @@
         "projects.ai.button": "Zobrazit případovou studii a prezentaci <span aria-hidden=\"true\">↗</span>",
 
         "projects.java.media": "Java · Objektově orientované programování",
-        "projects.java.type": "VŠE · PROGRAMOVÁNÍ V JAVĚ · VE SLOVENŠTINĚ",
+        "projects.java.type": "VŠE · PROGRAMOVÁNÍ V JAVĚ",
         "projects.java.title": "Last Exit — Textová adventura",
-        "projects.java.description": "Konzolová textová adventura z prostředí podzemní laboratoře. Je vytvořená v Javě 17+ s využitím nástrojů Maven a JUnit 5. Nabízí prozkoumávání místností, interakce s předměty, časový limit 15 minut a ukládání a načítání hry.",
+        "projects.java.description": "Konzolová textová adventura z prostředí podzemní laboratoře. Je vytvořená v Javě 17+ s využitím nástrojů Maven a JUnit 5. Nabízí prozkoumávání místností, interakce s předměty, časový limit 15 minut a ukládání a načítání hry. Samotná hra je ve slovenštině.",
         "projects.java.technologies": "<strong>Technologie:</strong> Java, Maven, JUnit 5, práce se soubory",
         "projects.java.link": "Zobrazit zdrojový kód na GitHubu <span aria-hidden=\"true\">↗</span>",
 
@@ -224,8 +224,8 @@
 
         if (languageToggle) {
             languageToggle.innerHTML = useCzech
-                ? '<span class="language-flag" aria-hidden=\"true\">🇬🇧</span>'
-                : '<span class="language-flag" aria-hidden=\"true\">🇨🇿</span>';
+                ? '<img class="language-flag" src="flag-gb.svg" alt="" width="24" height="16">'
+                : '<img class="language-flag" src="flag-cz.svg" alt="" width="24" height="16">';
 
             const label = useCzech ? "Přepnout do angličtiny" : "Zobrazit web v češtině";
             languageToggle.setAttribute("aria-label", label);
