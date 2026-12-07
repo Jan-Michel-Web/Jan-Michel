@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Jan Michel's personal portfolio showcasing projects in IT, business, digital media, and applied informatics.">
+    <meta id="page-description" name="description" content="Jan Michel's personal portfolio showcasing projects in IT, business, digital media, and applied informatics.">
     <meta name="theme-color" content="#172554">
     <title>Jan Michel | IT, Business & Creative Portfolio</title>
 
@@ -11,19 +11,24 @@
     <script src="script.js" defer></script>
 </head>
 <body>
-    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <a class="skip-link" href="#main-content" data-i18n="skip">Skip to main content</a>
 
     <header class="site-header">
         <div class="container header-inner">
-            <a class="brand" href="#home" aria-label="Jan Michel — home">JM<span>.</span></a>
+            <div class="header-brand-group">
+                <a class="brand" href="#home" aria-label="Jan Michel — home">JM<span>.</span></a>
+                <button class="language-toggle" id="language-toggle" type="button" aria-label="Zobrazit web v češtině" title="Zobrazit web v češtině">
+                    <span class="language-flag" aria-hidden="true">🇨🇿</span>
+                </button>
+            </div>
 
-            <nav class="main-nav" aria-label="Main navigation">
-                <a href="#about">About</a>
-                <a href="#skills">Skills</a>
-                <a href="#projects">Projects</a>
-                <a href="#education">Education</a>
-                <a href="#resume">Resume</a>
-                <a href="#contact">Contact</a>
+            <nav class="main-nav" aria-label="Main navigation" data-i18n-aria-label="nav.label">
+                <a href="#about" data-i18n="nav.about">About</a>
+                <a href="#skills" data-i18n="nav.skills">Skills</a>
+                <a href="#projects" data-i18n="nav.projects">Projects</a>
+                <a href="#education" data-i18n="nav.education">Education</a>
+                <a href="#resume" data-i18n="nav.resume">Resume</a>
+                <a href="#contact" data-i18n="nav.contact">Contact</a>
             </nav>
         </div>
     </header>
@@ -33,24 +38,24 @@
         <section class="hero section" id="home" aria-labelledby="hero-title">
             <div class="container hero-layout">
                 <div class="hero-content">
-                    <p class="eyebrow">PERSONAL PORTFOLIO · 2026</p>
-                    <h1 id="hero-title">Hi, I'm <span>Jan Michel.</span></h1>
-                    <h2>Applied Informatics Student at VŠE</h2>
-                    <p class="hero-lead">
+                    <p class="eyebrow" data-i18n="hero.eyebrow">PERSONAL PORTFOLIO · 2026</p>
+                    <h1 id="hero-title" data-i18n="hero.title">Hi, I'm <span>Jan Michel.</span></h1>
+                    <h2 data-i18n="hero.subtitle">Applied Informatics Student at VŠE</h2>
+                    <p class="hero-lead" data-i18n="hero.lead">
                         Exploring the intersection of technology, business, and problem-solving.
                     </p>
-                    <p class="hero-description">
+                    <p class="hero-description" data-i18n="hero.description">
                         I combine a foundation in information technology with an interest in business,
                         analytical thinking, and practical solutions. This portfolio showcases selected
                         projects from my education and my ongoing development at university.
                     </p>
                     <div class="hero-actions">
-                        <a class="button button-primary" href="#projects">Explore my projects</a>
-                        <a class="button button-secondary" href="#contact">Get in touch</a>
+                        <a class="button button-primary" href="#projects" data-i18n="hero.projectsButton">Explore my projects</a>
+                        <a class="button button-secondary" href="#contact" data-i18n="hero.contactButton">Get in touch</a>
                     </div>
                 </div>
                 <div class="hero-portrait">
-                    <img src="profile.jpg" alt="Portrait of Jan Michel" width="720" height="720">
+                    <img src="profile.jpg" alt="Portrait of Jan Michel" width="720" height="720" data-i18n-alt="hero.photoAlt">
                 </div>
             </div>
         </section>
@@ -58,25 +63,25 @@
         <!-- ABOUT -->
         <section class="section" id="about" aria-labelledby="about-title">
             <div class="container content-narrow">
-                <p class="eyebrow">A LITTLE ABOUT ME</p>
-                <h2 class="section-title" id="about-title">About Me</h2>
-                <p>
+                <p class="eyebrow" data-i18n="about.eyebrow">A LITTLE ABOUT ME</p>
+                <h2 class="section-title" id="about-title" data-i18n="about.title">About Me</h2>
+                <p data-i18n="about.paragraph1">
                     I am an Applied Informatics student at the Prague University of Economics and
                     Business (VŠE), with a background in information technology from Business Academy
                     in Prague.
                 </p>
-                <p>
+                <p data-i18n="about.paragraph2">
                     During my secondary studies, I developed a foundation in computer systems,
                     operating systems, computer networks, databases, and web technologies. I also
                     studied economics and accounting, gaining an understanding of how technology and
                     business can complement each other.
                 </p>
-                <p>
+                <p data-i18n="about.paragraph3">
                     I enjoy solving practical problems, learning new technologies, and exploring how
                     digital tools can improve the way people work. Through my studies at VŠE, I am
                     continuing to develop my programming, technical, and analytical skills.
                 </p>
-                <p>
+                <p data-i18n="about.paragraph4">
                     This portfolio brings together selected projects from my secondary education,
                     creative work, and ongoing university studies.
                 </p>
@@ -86,30 +91,30 @@
         <!-- SKILLS -->
         <section class="section section-muted" id="skills" aria-labelledby="skills-title">
             <div class="container">
-                <p class="eyebrow">WHAT I WORK WITH</p>
-                <h2 class="section-title" id="skills-title">Skills & Tools</h2>
-                <p class="section-intro">
+                <p class="eyebrow" data-i18n="skills.eyebrow">WHAT I WORK WITH</p>
+                <h2 class="section-title" id="skills-title" data-i18n="skills.title">Skills & Tools</h2>
+                <p class="section-intro" data-i18n="skills.intro">
                     A selection of the technical and creative tools I have used during my studies
                     and personal projects.
                 </p>
 
                 <div class="skills-grid">
                     <article class="skill-card">
-                        <h3>IT Fundamentals</h3>
-                        <ul class="tag-list" aria-label="IT fundamentals">
-                            <li>Computer Hardware</li>
-                            <li>Operating Systems</li>
-                            <li>Computer Networks</li>
-                            <li>Virtualization</li>
-                            <li>Databases</li>
-                            <li>Web Technologies</li>
+                        <h3 data-i18n="skills.fundamentals">IT Fundamentals</h3>
+                        <ul class="tag-list" aria-label="IT fundamentals" data-i18n-aria-label="skills.fundamentalsLabel">
+                            <li data-i18n="skills.hardware">Computer Hardware</li>
+                            <li data-i18n="skills.operatingSystems">Operating Systems</li>
+                            <li data-i18n="skills.networks">Computer Networks</li>
+                            <li data-i18n="skills.virtualization">Virtualization</li>
+                            <li data-i18n="skills.databases">Databases</li>
+                            <li data-i18n="skills.webTechnologies">Web Technologies</li>
                         </ul>
                     </article>
 
                     <article class="skill-card">
-                        <h3>Programming & Web</h3>
-                        <ul class="tag-list" aria-label="Programming and web technologies">
-                            <li>Java <span class="tag-note">(currently learning)</span></li>
+                        <h3 data-i18n="skills.programming">Programming & Web</h3>
+                        <ul class="tag-list" aria-label="Programming and web technologies" data-i18n-aria-label="skills.programmingLabel">
+                            <li>Java <span class="tag-note" data-i18n="skills.currentlyLearning">(currently learning)</span></li>
                             <li>Python</li>
                             <li>HTML</li>
                             <li>CSS</li>
@@ -117,8 +122,8 @@
                     </article>
 
                     <article class="skill-card">
-                        <h3>Business & Productivity</h3>
-                        <ul class="tag-list" aria-label="Business and productivity tools">
+                        <h3 data-i18n="skills.business">Business & Productivity</h3>
+                        <ul class="tag-list" aria-label="Business and productivity tools" data-i18n-aria-label="skills.businessLabel">
                             <li>Microsoft Excel</li>
                             <li>Microsoft Word</li>
                             <li>Microsoft PowerPoint</li>
@@ -127,8 +132,8 @@
                     </article>
 
                     <article class="skill-card">
-                        <h3>Design & Digital Media</h3>
-                        <ul class="tag-list" aria-label="Design and digital media tools">
+                        <h3 data-i18n="skills.design">Design & Digital Media</h3>
+                        <ul class="tag-list" aria-label="Design and digital media tools" data-i18n-aria-label="skills.designLabel">
                             <li>Adobe Photoshop</li>
                             <li>Adobe Illustrator</li>
                             <li>Adobe Premiere Pro</li>
@@ -142,9 +147,9 @@
         <!-- PROJECTS: selected work, ordered by relevance -->
         <section class="section" id="projects" aria-labelledby="projects-title">
             <div class="container">
-                <p class="eyebrow">SELECTED WORK</p>
-                <h2 class="section-title" id="projects-title">Projects</h2>
-                <p class="section-intro">
+                <p class="eyebrow" data-i18n="projects.eyebrow">SELECTED WORK</p>
+                <h2 class="section-title" id="projects-title" data-i18n="projects.title">Projects</h2>
+                <p class="section-intro" data-i18n="projects.intro">
                     Selected projects from my university studies, secondary-school education, and creative work.
                 </p>
 
@@ -153,20 +158,20 @@
                     <article class="project-card">
                         <div class="project-media project-media-ai">
                             <span class="project-number" aria-hidden="true">01</span>
-                            <span class="media-label">Research · Problem-Solving</span>
+                            <span class="media-label" data-i18n="projects.ai.media">Research · Problem-Solving</span>
                         </div>
                         <div class="project-body">
-                            <p class="project-type">VŠE · TEAM CASE STUDY</p>
-                            <h3>Student Overreliance on Artificial Intelligence</h3>
-                            <p>
+                            <p class="project-type" data-i18n="projects.ai.type">VŠE · TEAM CASE STUDY</p>
+                            <h3 data-i18n="projects.ai.title">Student Overreliance on Artificial Intelligence</h3>
+                            <p data-i18n="projects.ai.description">
                                 A team case study for the Problem Solving course at VŠE exploring when AI supports
                                 learning and when it risks replacing students' own thinking. The project draws on
                                 a questionnaire of 23 first-year FIS students and compares possible interventions.
                             </p>
-                            <p class="project-tools"><strong>Methods:</strong> Questionnaire, Fishbone Diagram, 5 Whys, Risk Matrix</p>
+                            <p class="project-tools" data-i18n="projects.ai.methods"><strong>Methods:</strong> Questionnaire, Fishbone Diagram, 5 Whys, Risk Matrix</p>
                             <button class="text-link project-modal-trigger" type="button"
                                     data-open-modal="ai-case-study-modal"
-                                    aria-haspopup="dialog" aria-controls="ai-case-study-modal">
+                                    aria-haspopup="dialog" aria-controls="ai-case-study-modal" data-i18n="projects.ai.button">
                                 View case study &amp; presentation <span aria-hidden="true">↗</span>
                             </button>
                         </div>
@@ -176,18 +181,18 @@
                     <article class="project-card">
                         <div class="project-media project-media-java">
                             <span class="project-number" aria-hidden="true">02</span>
-                            <span class="media-label">Java · Object-Oriented Programming</span>
+                            <span class="media-label" data-i18n="projects.java.media">Java · Object-Oriented Programming</span>
                         </div>
                         <div class="project-body">
-                            <p class="project-type">VŠE · JAVA PROGRAMMING · SLOVAK LANGUAGE</p>
-                            <h3>Last Exit — Text Adventure</h3>
-                            <p>
+                            <p class="project-type" data-i18n="projects.java.type">VŠE · JAVA PROGRAMMING · SLOVAK LANGUAGE</p>
+                            <h3 data-i18n="projects.java.title">Last Exit — Text Adventure</h3>
+                            <p data-i18n="projects.java.description">
                                 A console-based text adventure set in an underground laboratory. Built with Java 17+,
                                 Maven, and JUnit 5, it features room exploration, item interactions, a 15-minute time
                                 limit, and save/load functionality.
                             </p>
-                            <p class="project-tools"><strong>Technologies:</strong> Java, Maven, JUnit 5, File I/O</p>
-                            <a class="text-link" href="https://github.com/Jan-Michel-Web/Last-Exit-Semestralni-Prace" target="_blank" rel="noopener noreferrer">
+                            <p class="project-tools" data-i18n="projects.java.technologies"><strong>Technologies:</strong> Java, Maven, JUnit 5, File I/O</p>
+                            <a class="text-link" href="https://github.com/Jan-Michel-Web/Last-Exit-Semestralni-Prace" target="_blank" rel="noopener noreferrer" data-i18n="projects.java.link">
                                 View source code on GitHub <span aria-hidden="true">↗</span>
                             </a>
                         </div>
@@ -197,22 +202,22 @@
                     <article class="project-card">
                         <div class="project-media project-media-video">
                             <span class="project-number" aria-hidden="true">03</span>
-                            <span class="media-label">IT Infrastructure · Networking</span>
+                            <span class="media-label" data-i18n="projects.server.media">IT Infrastructure · Networking</span>
                         </div>
                         <div class="project-body">
-                            <p class="project-type">SECONDARY SCHOOL PROJECT</p>
-                            <h3>Virtual Server Setup &amp; Network File Sharing</h3>
-                            <p>
+                            <p class="project-type" data-i18n="projects.server.type">SECONDARY SCHOOL PROJECT</p>
+                            <h3 data-i18n="projects.server.title">Virtual Server Setup &amp; Network File Sharing</h3>
+                            <p data-i18n="projects.server.description">
                                 A practical tutorial demonstrating how to create an Ubuntu virtual server in Oracle
                                 VirtualBox, configure NAT and Bridged networking, connect a computer to the server,
                                 and set up file sharing.
                             </p>
-                            <p class="project-tools"><strong>Tools:</strong> Oracle VirtualBox, Ubuntu Linux</p>
-                            <p>
+                            <p class="project-tools" data-i18n="projects.server.tools"><strong>Tools:</strong> Oracle VirtualBox, Ubuntu Linux</p>
+                            <p data-i18n="projects.server.note">
                                 Created as an instructional video during my secondary-school studies. An English
                                 version is planned.
                             </p>
-                            <a class="text-link" href="https://www.youtube.com/watch?v=yagWkUPoXTc" target="_blank" rel="noopener noreferrer">
+                            <a class="text-link" href="https://www.youtube.com/watch?v=yagWkUPoXTc" target="_blank" rel="noopener noreferrer" data-i18n="projects.server.link">
                                 Watch the original video <span aria-hidden="true">↗</span>
                             </a>
                         </div>
@@ -222,20 +227,20 @@
                     <article class="project-card">
                         <div class="project-media project-media-creative">
                             <span class="project-number" aria-hidden="true">04</span>
-                            <span class="media-label">Digital Design · Technical Modeling</span>
+                            <span class="media-label" data-i18n="projects.creative.media">Digital Design · Technical Modeling</span>
                         </div>
                         <div class="project-body">
-                            <p class="project-type">CREATIVE WORK</p>
-                            <h3>Creative Work — Visual Identity &amp; AutoCAD</h3>
-                            <p>
+                            <p class="project-type" data-i18n="projects.creative.type">CREATIVE WORK</p>
+                            <h3 data-i18n="projects.creative.title">Creative Work — Visual Identity &amp; AutoCAD</h3>
+                            <p data-i18n="projects.creative.description">
                                 A selection of work combining visual communication and technical modeling: a visual
                                 identity designed in Adobe Illustrator for a local fishing association, alongside a
                                 3D iPhone 13 model created in AutoCAD.
                             </p>
-                            <p class="project-tools"><strong>Tools:</strong> Adobe Illustrator, Photoshop, AutoCAD</p>
+                            <p class="project-tools" data-i18n="projects.creative.tools"><strong>Tools:</strong> Adobe Illustrator, Photoshop, AutoCAD</p>
                             <button class="text-link project-modal-trigger" type="button"
                                     data-open-modal="creative-work-modal"
-                                    aria-haspopup="dialog" aria-controls="creative-work-modal">
+                                    aria-haspopup="dialog" aria-controls="creative-work-modal" data-i18n="projects.creative.button">
                                 View creative work <span aria-hidden="true">↗</span>
                             </button>
                         </div>
@@ -247,31 +252,31 @@
         <!-- EDUCATION -->
         <section class="section section-muted" id="education" aria-labelledby="education-title">
             <div class="container content-narrow">
-                <p class="eyebrow">MY BACKGROUND</p>
-                <h2 class="section-title" id="education-title">Education & Achievements</h2>
+                <p class="eyebrow" data-i18n="education.eyebrow">MY BACKGROUND</p>
+                <h2 class="section-title" id="education-title" data-i18n="education.title">Education & Achievements</h2>
 
                 <div class="education-list">
                     <article class="education-item">
-                        <p class="education-date">2026 – Present</p>
+                        <p class="education-date" data-i18n="education.dateCurrent">2026 – Present</p>
                         <h3>Prague University of Economics and Business (VŠE)</h3>
-                        <p>Applied Informatics · Faculty of Informatics and Statistics</p>
+                        <p data-i18n="education.currentProgram">Applied Informatics · Faculty of Informatics and Statistics</p>
                     </article>
 
                     <article class="education-item">
-                        <p class="education-date">Completed in 2026</p>
+                        <p class="education-date" data-i18n="education.dateCompleted">Completed in 2026</p>
                         <h3>Business Academy Dušní, Prague</h3>
-                        <p>Secondary education in Information Technology</p>
+                        <p data-i18n="education.secondaryProgram">Secondary education in Information Technology</p>
                     </article>
                 </div>
 
                 <div class="achievement-list">
                     <div class="achievement-item">
-                        <h3>Cambridge English B2 Certificate</h3>
-                        <p>Cambridge B2 First (FCE) English language certificate.</p>
+                        <h3 data-i18n="education.cambridgeTitle">Cambridge English B2 Certificate</h3>
+                        <p data-i18n="education.cambridgeDescription">Cambridge B2 First (FCE) English language certificate.</p>
                     </div>
                     <div class="achievement-item">
-                        <h3>High School Graduate</h3>
-                        <p>Graduated with Honors in IT, Economics, Practical MS Office & Accounting.</p>
+                        <h3 data-i18n="education.graduateTitle">High School Graduate</h3>
+                        <p data-i18n="education.graduateDescription">Graduated with Honors in IT, Economics, Practical MS Office & Accounting.</p>
                     </div>
                 </div>
             </div>
@@ -280,21 +285,21 @@
         <!-- RESUME -->
         <section class="section resume-section" id="resume" aria-labelledby="resume-title">
             <div class="container content-narrow">
-                <p class="eyebrow">CURRICULUM VITAE</p>
-                <h2 class="section-title" id="resume-title">My Resume</h2>
+                <p class="eyebrow" data-i18n="resume.eyebrow">CURRICULUM VITAE</p>
+                <h2 class="section-title" id="resume-title" data-i18n="resume.title">My Resume</h2>
                 <div class="resume-card">
                     <div class="resume-file-info">
                         <span class="resume-file-icon" aria-hidden="true">PDF</span>
                         <div>
-                            <h3>Jan Michel — Resume</h3>
-                            <p>My current CV, including my education, skills, work experience, and certifications.</p>
+                            <h3 data-i18n="resume.fileTitle">Jan Michel — Resume</h3>
+                            <p data-i18n="resume.description">My current CV, including my education, skills, work experience, and certifications.</p>
                         </div>
                     </div>
                     <div class="resume-actions">
-                        <a class="button button-primary" href="Resume.pdf" target="_blank" rel="noopener noreferrer">
+                        <a class="button button-primary" href="Resume.pdf" target="_blank" rel="noopener noreferrer" data-i18n="resume.view">
                             View Resume <span aria-hidden="true">↗</span>
                         </a>
-                        <a class="button button-secondary" href="Resume.pdf" download="Jan-Michel-Resume.pdf">
+                        <a class="button button-secondary" href="Resume.pdf" download="Jan-Michel-Resume.pdf" data-i18n="resume.download">
                             Download PDF <span aria-hidden="true">↓</span>
                         </a>
                     </div>
@@ -306,28 +311,28 @@
         <!-- CONTACT -->
         <section class="section contact-section" id="contact" aria-labelledby="contact-title">
             <div class="container content-narrow">
-                <p class="eyebrow">GET IN TOUCH</p>
-                <h2 class="section-title" id="contact-title">Let's Connect</h2>
-                <p>
+                <p class="eyebrow" data-i18n="contact.eyebrow">GET IN TOUCH</p>
+                <h2 class="section-title" id="contact-title" data-i18n="contact.title">Let's Connect</h2>
+                <p data-i18n="contact.description">
                     I'm always interested in learning, exploring new ideas, and working on meaningful
                     projects. Feel free to explore my work or get in touch.
                 </p>
 
                 <address class="contact-list">
                     <p>
-                        <span class="contact-label">Email · Personal</span>
+                        <span class="contact-label" data-i18n="contact.personalEmail">Email · Personal</span>
                         <a href="mailto:jan.michel2007@gmail.com">jan.michel2007@gmail.com</a>
                     </p>
                     <p>
-                        <span class="contact-label">Email · VŠE</span>
+                        <span class="contact-label" data-i18n="contact.universityEmail">Email · VŠE</span>
                         <a href="mailto:micj14@vse.cz">micj14@vse.cz</a>
                     </p>
                     <p>
-                        <span class="contact-label">Phone</span>
+                        <span class="contact-label" data-i18n="contact.phone">Phone</span>
                         <a href="tel:+420702190379">+420 702 190 379</a>
                     </p>
                     <p>
-                        <span class="contact-label">LinkedIn</span>
+                        <span class="contact-label" data-i18n="contact.linkedin">LinkedIn</span>
                         <a href="https://www.linkedin.com/in/jan-michel-2402b2386/" target="_blank" rel="noopener noreferrer">linkedin.com/in/jan-michel-2402b2386</a>
                     </p>
                 </address>
@@ -341,37 +346,37 @@
             aria-describedby="ai-case-study-modal-description">
         <div class="project-modal-header">
             <div>
-                <p class="eyebrow">VŠE FIS · TEAM CASE STUDY</p>
-                <h2 id="ai-case-study-modal-title">Student Overreliance on AI</h2>
+                <p class="eyebrow" data-i18n="modal.ai.eyebrow">VŠE FIS · TEAM CASE STUDY</p>
+                <h2 id="ai-case-study-modal-title" data-i18n="modal.ai.title">Student Overreliance on AI</h2>
             </div>
-            <button class="project-modal-close" type="button" data-close-modal aria-label="Close case study">&times;</button>
+            <button class="project-modal-close" type="button" data-close-modal aria-label="Close case study" data-i18n-aria-label="modal.ai.closeLabel">&times;</button>
         </div>
         <div class="project-modal-body">
-            <p id="ai-case-study-modal-description">
+            <p id="ai-case-study-modal-description" data-i18n="modal.ai.description">
                 This case study explores how AI can support students' learning while also creating a risk that
                 it replaces their own attempts to solve problems. The project focuses on overreliance, not clinical addiction.
             </p>
 
-            <h3 class="modal-section-title">Approach</h3>
-            <p>
+            <h3 class="modal-section-title" data-i18n="modal.ai.approachTitle">Approach</h3>
+            <p data-i18n="modal.ai.approach">
                 The team combined an anonymous questionnaire among first-year FIS students with external research.
                 The analysis used a Fishbone Diagram, 5 Whys, comparisons of solution options, and a risk matrix.
             </p>
-            <p>
+            <p data-i18n="modal.ai.teamwork">
                 Developed as a team project for the Problem Solving course at VŠE, the case study brought together
                 research, structured problem analysis, and the evaluation of practical interventions. Working as a
                 team helped us consider different perspectives and turn the analysis into a practical proposal.
             </p>
 
-            <h3 class="modal-section-title">Proposed direction: AI Study Smart</h3>
-            <p>
+            <h3 class="modal-section-title" data-i18n="modal.ai.proposalTitle">Proposed direction: AI Study Smart</h3>
+            <p data-i18n="modal.ai.proposal">
                 The recommended approach encourages students to <strong>Try → Hint → Solve → Verify</strong>:
                 attempt the task independently, request hints rather than a finished answer, solve it in their own
                 words, and verify the result. The proposal combines a short study guide, a practical workshop, and
                 assessment tasks that check independent understanding.
             </p>
             <div class="modal-downloads">
-                <a class="button button-primary" href="ai-overreliance-case-study-team-10.pptx" download>
+                <a class="button button-primary" href="ai-overreliance-case-study-team-10.pptx" download data-i18n="modal.ai.download">
                     Download presentation (PPTX · Czech) <span aria-hidden="true">↓</span>
                 </a>
             </div>
@@ -384,58 +389,58 @@
             aria-describedby="creative-work-modal-description">
         <div class="project-modal-header">
             <div>
-                <p class="eyebrow">SELECTED CREATIVE WORK</p>
-                <h2 id="creative-work-modal-title">Creative Work</h2>
+                <p class="eyebrow" data-i18n="modal.creative.eyebrow">SELECTED CREATIVE WORK</p>
+                <h2 id="creative-work-modal-title" data-i18n="modal.creative.title">Creative Work</h2>
             </div>
-            <button class="project-modal-close" type="button" data-close-modal aria-label="Close creative work">&times;</button>
+            <button class="project-modal-close" type="button" data-close-modal aria-label="Close creative work" data-i18n-aria-label="modal.creative.closeLabel">&times;</button>
         </div>
         <div class="project-modal-body">
-            <p id="creative-work-modal-description">
+            <p id="creative-work-modal-description" data-i18n="modal.creative.description">
                 A combination of visual identity design and 3D technical modeling, showing different ways I use
                 digital tools to create both visual concepts and technical projects.
             </p>
 
-            <h3 class="modal-section-title">Logo &amp; Visual Identity</h3>
-            <p>
+            <h3 class="modal-section-title" data-i18n="modal.creative.logoTitle">Logo &amp; Visual Identity</h3>
+            <p data-i18n="modal.creative.logoDescription">
                 A visual identity concept created in Adobe Illustrator for a local fishing association, presented
                 through the emblem and two product mockups.
             </p>
             <div class="project-modal-gallery">
                 <figure class="modal-gallery-item modal-gallery-item-logo">
-                    <img src="adobe-logo.png" alt="The primary dark-green fishing association emblem with a fish, trees, and waves." width="223" height="282" loading="lazy">
-                    <figcaption>Primary emblem</figcaption>
+                    <img src="adobe-logo.png" alt="The primary dark-green fishing association emblem with a fish, trees, and waves." width="223" height="282" loading="lazy" data-i18n-alt="modal.creative.logoAlt">
+                    <figcaption data-i18n="modal.creative.logoCaption">Primary emblem</figcaption>
                 </figure>
                 <figure class="modal-gallery-item">
-                    <img src="adobe-mug.webp" alt="Black takeaway cup featuring the fishing association emblem." width="2048" height="1536" loading="lazy">
-                    <figcaption>Takeaway cup mockup</figcaption>
+                    <img src="adobe-mug.webp" alt="Black takeaway cup featuring the fishing association emblem." width="2048" height="1536" loading="lazy" data-i18n-alt="modal.creative.mugAlt">
+                    <figcaption data-i18n="modal.creative.mugCaption">Takeaway cup mockup</figcaption>
                 </figure>
                 <figure class="modal-gallery-item">
-                    <img src="adobe-bag.webp" alt="Paper shopping bag featuring the fishing association emblem." width="2048" height="1536" loading="lazy">
-                    <figcaption>Paper bag mockup</figcaption>
+                    <img src="adobe-bag.webp" alt="Paper shopping bag featuring the fishing association emblem." width="2048" height="1536" loading="lazy" data-i18n-alt="modal.creative.bagAlt">
+                    <figcaption data-i18n="modal.creative.bagCaption">Paper bag mockup</figcaption>
                 </figure>
             </div>
 
-            <h3 class="modal-section-title">AutoCAD Model — iPhone 13</h3>
-            <p>
+            <h3 class="modal-section-title" data-i18n="modal.creative.autocadTitle">AutoCAD Model — iPhone 13</h3>
+            <p data-i18n="modal.creative.autocadDescription">
                 A 3D model of an iPhone 13 created in AutoCAD. Download the original drawing to inspect the model
                 in AutoCAD or another compatible CAD application.
             </p>
-            <div class="modal-downloads" aria-label="AutoCAD project files">
-                <a class="button button-primary" href="iphone13-model.dwg" download>
+            <div class="modal-downloads" aria-label="AutoCAD project files" data-i18n-aria-label="modal.creative.filesLabel">
+                <a class="button button-primary" href="iphone13-model.dwg" download data-i18n="modal.creative.dwg">
                     Download drawing (.DWG) <span aria-hidden="true">↓</span>
                 </a>
-                <a class="button button-secondary" href="iphone13-model-backup.bak" download>
+                <a class="button button-secondary" href="iphone13-model-backup.bak" download data-i18n="modal.creative.backup">
                     Download backup (.BAK) <span aria-hidden="true">↓</span>
                 </a>
             </div>
-            <p class="project-file-note">The DWG is the main project file. The BAK file is included as a backup copy.</p>
+            <p class="project-file-note" data-i18n="modal.creative.fileNote">The DWG is the main project file. The BAK file is included as a backup copy.</p>
         </div>
     </dialog>
 
     <footer class="site-footer">
         <div class="container footer-inner">
             <p>© <span id="current-year">2026</span> Jan Michel</p>
-            <a href="#home">Back to top ↑</a>
+            <a href="#home" data-i18n="footer.backToTop">Back to top ↑</a>
         </div>
     </footer>
 </body>
