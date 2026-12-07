@@ -208,8 +208,10 @@ button:focus-visible {
 
 .language-flag {
     display: block;
-    font-size: 1.55rem;
-    line-height: 1;
+    width: 24px;
+    height: 16px;
+    object-fit: cover;
+    border-radius: 2px;
 }
 
 .brand {
@@ -1107,7 +1109,7 @@ button:focus-visible {
 
 /* Resume */
 .resume-section {
-    background: var(--surface-soft);
+    background: var(--page);
 }
 
 .resume-card {
