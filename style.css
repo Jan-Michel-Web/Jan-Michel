@@ -1313,7 +1313,7 @@ button:focus-visible {
 
     .brand {
         flex: 0 0 auto;
-        align-self: flex-start;
+        align-self: center;
         font-size: 1.25rem;
         line-height: 1.2;
     }
