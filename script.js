@@ -61,14 +61,14 @@
         "projects.ai.title": "Přílišné spoléhání studentů na umělou inteligenci",
         "projects.ai.description": "Týmová případová studie v rámci předmětu Řešení problémů na VŠE. Zabývá se tím, kdy umělá inteligence podporuje učení a kdy naopak hrozí, že nahradí vlastní přemýšlení studentů. Projekt vychází z dotazníku mezi 23 studenty prvního ročníku FIS a porovnává možná řešení.",
         "projects.ai.methods": "<strong>Metody:</strong> Dotazník, Ishikawův diagram, metoda 5 Why, matice rizik",
-        "projects.ai.button": "Zobrazit případovou studii a prezentaci <span aria-hidden="true">↗</span>",
+        "projects.ai.button": "Zobrazit případovou studii a prezentaci <span aria-hidden=\"true\">↗</span>",
 
         "projects.java.media": "Java · Objektově orientované programování",
         "projects.java.type": "VŠE · PROGRAMOVÁNÍ V JAVĚ · VE SLOVENŠTINĚ",
         "projects.java.title": "Last Exit — Textová adventura",
         "projects.java.description": "Konzolová textová adventura z prostředí podzemní laboratoře. Je vytvořená v Javě 17+ s využitím nástrojů Maven a JUnit 5. Nabízí prozkoumávání místností, interakce s předměty, časový limit 15 minut a ukládání a načítání hry.",
         "projects.java.technologies": "<strong>Technologie:</strong> Java, Maven, JUnit 5, práce se soubory",
-        "projects.java.link": "Zobrazit zdrojový kód na GitHubu <span aria-hidden="true">↗</span>",
+        "projects.java.link": "Zobrazit zdrojový kód na GitHubu <span aria-hidden=\"true\">↗</span>",
 
         "projects.server.media": "IT infrastruktura · Počítačové sítě",
         "projects.server.type": "STŘEDOŠKOLSKÝ PROJEKT",
@@ -76,14 +76,14 @@
         "projects.server.description": "Praktický návod, který ukazuje, jak vytvořit virtuální server s Ubuntu v Oracle VirtualBoxu, nastavit síťování NAT a Bridged, připojit počítač k serveru a nakonfigurovat sdílení souborů.",
         "projects.server.tools": "<strong>Nástroje:</strong> Oracle VirtualBox, Ubuntu Linux",
         "projects.server.note": "Projekt vznikl jako instruktážní video během mého středoškolského studia. Anglická verze se připravuje.",
-        "projects.server.link": "Přehrát původní video <span aria-hidden="true">↗</span>",
+        "projects.server.link": "Přehrát původní video <span aria-hidden=\"true\">↗</span>",
 
         "projects.creative.media": "Digitální design · Technické modelování",
         "projects.creative.type": "KREATIVNÍ TVORBA",
         "projects.creative.title": "Kreativní tvorba — vizuální identita a AutoCAD",
         "projects.creative.description": "Výběr prací propojujících vizuální komunikaci a technické modelování: vizuální identita vytvořená v Adobe Illustratoru pro místní rybářský spolek a 3D model iPhonu 13 vytvořený v AutoCADu.",
         "projects.creative.tools": "<strong>Nástroje:</strong> Adobe Illustrator, Photoshop, AutoCAD",
-        "projects.creative.button": "Zobrazit kreativní tvorbu <span aria-hidden="true">↗</span>",
+        "projects.creative.button": "Zobrazit kreativní tvorbu <span aria-hidden=\"true\">↗</span>",
 
         "education.eyebrow": "MOJE DOSAVADNÍ CESTA",
         "education.title": "Vzdělání a úspěchy",
@@ -100,8 +100,8 @@
         "resume.title": "Můj životopis",
         "resume.fileTitle": "Jan Michel — životopis",
         "resume.description": "Můj aktuální životopis obsahující informace o vzdělání, dovednostech, pracovních zkušenostech a certifikátech.",
-        "resume.view": "Zobrazit životopis <span aria-hidden="true">↗</span>",
-        "resume.download": "Stáhnout PDF <span aria-hidden="true">↓</span>",
+        "resume.view": "Zobrazit životopis <span aria-hidden=\"true\">↗</span>",
+        "resume.download": "Stáhnout PDF <span aria-hidden=\"true\">↓</span>",
 
         "contact.eyebrow": "SPOJME SE",
         "contact.title": "Pojďme se spojit",
@@ -120,7 +120,7 @@
         "modal.ai.teamwork": "Projekt vznikl jako týmová práce v předmětu Řešení problémů na VŠE. Propojili jsme výzkum, strukturovanou analýzu problému a vyhodnocení praktických opatření. Spolupráce nám pomohla zohlednit různé pohledy a převést analýzu do konkrétního návrhu.",
         "modal.ai.proposalTitle": "Navrhovaný přístup: AI Study Smart",
         "modal.ai.proposal": "Doporučený přístup vede studenty k postupu <strong>Vyzkoušej → Nápověda → Vyřeš → Ověř</strong>: nejprve se pokusit úlohu vyřešit samostatně, požádat o nápovědu místo hotové odpovědi, formulovat řešení vlastními slovy a nakonec si výsledek ověřit. Návrh kombinuje stručného studijního průvodce, praktický workshop a úkoly ověřující samostatné porozumění.",
-        "modal.ai.download": "Stáhnout prezentaci (PPTX · v češtině) <span aria-hidden="true">↓</span>",
+        "modal.ai.download": "Stáhnout prezentaci (PPTX · v češtině) <span aria-hidden=\"true\">↓</span>",
 
         "modal.creative.eyebrow": "VÝBĚR KREATIVNÍ TVORBY",
         "modal.creative.title": "Kreativní tvorba",
@@ -137,8 +137,8 @@
         "modal.creative.autocadTitle": "Model v AutoCADu — iPhone 13",
         "modal.creative.autocadDescription": "3D model iPhonu 13 vytvořený v AutoCADu. Původní výkres si můžete stáhnout a prohlédnout v AutoCADu nebo jiné kompatibilní CAD aplikaci.",
         "modal.creative.filesLabel": "Soubory projektu AutoCAD",
-        "modal.creative.dwg": "Stáhnout výkres (.DWG) <span aria-hidden="true">↓</span>",
-        "modal.creative.backup": "Stáhnout záložní soubor (.BAK) <span aria-hidden="true">↓</span>",
+        "modal.creative.dwg": "Stáhnout výkres (.DWG) <span aria-hidden=\"true\">↓</span>",
+        "modal.creative.backup": "Stáhnout záložní soubor (.BAK) <span aria-hidden=\"true\">↓</span>",
         "modal.creative.fileNote": "DWG je hlavní soubor projektu. Soubor BAK je přiložen jako záložní kopie.",
 
         "footer.backToTop": "Zpět nahoru ↑"
@@ -224,8 +224,8 @@
 
         if (languageToggle) {
             languageToggle.innerHTML = useCzech
-                ? '<span class="language-flag" aria-hidden="true">🇬🇧</span>'
-                : '<span class="language-flag" aria-hidden="true">🇨🇿</span>';
+                ? '<span class="language-flag" aria-hidden=\"true\">🇬🇧</span>'
+                : '<span class="language-flag" aria-hidden=\"true\">🇨🇿</span>';
 
             const label = useCzech ? "Přepnout do angličtiny" : "Zobrazit web v češtině";
             languageToggle.setAttribute("aria-label", label);
