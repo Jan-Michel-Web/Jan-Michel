@@ -221,8 +221,8 @@
                 presentationDownload: "Prezentace-tymu-10-CZ.pptx"
             }
             : {
-                resume: "Resume.pdf",
-                resumeDownload: "Jan-Michel-Resume.pdf",
+                resume: "Jan_Michel_CV_EN.pdf",
+                resumeDownload: "Jan-Michel-CV-EN.pdf",
                 presentation: "ai-overreliance-case-study-team-10.pptx",
                 presentationDownload: "AI-Overreliance-Case-Study-EN.pptx"
             };
