@@ -47,7 +47,6 @@
         "skills.webTechnologies": "Webové technologie",
         "skills.programming": "Programování a web",
         "skills.programmingLabel": "Programování a webové technologie",
-        "skills.currentlyLearning": "(aktuálně se učím)",
         "skills.business": "Podnikání a produktivita",
         "skills.businessLabel": "Nástroje pro podnikání a produktivitu",
         "skills.design": "Design a digitální média",
