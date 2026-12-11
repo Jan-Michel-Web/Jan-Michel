@@ -88,6 +88,8 @@
         "education.eyebrow": "MOJE DOSAVADNÍ CESTA",
         "education.title": "Vzdělání a úspěchy",
         "education.dateCurrent": "2026 – současnost",
+        "education.university": "Vysoká škola ekonomická v Praze (VŠE)",
+        "education.school": "Obchodní akademie Dušní, Praha",
         "education.currentProgram": "Aplikovaná informatika · Fakulta informatiky a statistiky",
         "education.dateCompleted": "Dokončeno v roce 2026",
         "education.secondaryProgram": "Středoškolské vzdělání v oboru Informační technologie",
