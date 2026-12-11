@@ -211,6 +211,35 @@
             });
         });
 
+        // Keep document links in sync with the selected language.
+        const localizedFiles = useCzech
+            ? {
+                resume: "Jan_Michel_CV_CZ.pdf",
+                resumeDownload: "Jan-Michel-CV-CZ.pdf",
+                presentation: "Semestralka%20tym%2010.pptx",
+                presentationDownload: "Prezentace-tymu-10-CZ.pptx"
+            }
+            : {
+                resume: "Resume.pdf",
+                resumeDownload: "Jan-Michel-Resume.pdf",
+                presentation: "ai-overreliance-case-study-team-10.pptx",
+                presentationDownload: "AI-Overreliance-Case-Study-EN.pptx"
+            };
+
+        const resumeViewLink = document.getElementById("resume-view-link");
+        const resumeDownloadLink = document.getElementById("resume-download-link");
+        const presentationDownloadLink = document.getElementById("ai-presentation-download");
+
+        if (resumeViewLink) resumeViewLink.href = localizedFiles.resume;
+        if (resumeDownloadLink) {
+            resumeDownloadLink.href = localizedFiles.resume;
+            resumeDownloadLink.download = localizedFiles.resumeDownload;
+        }
+        if (presentationDownloadLink) {
+            presentationDownloadLink.href = localizedFiles.presentation;
+            presentationDownloadLink.download = localizedFiles.presentationDownload;
+        }
+
         document.documentElement.lang = useCzech ? "cs" : "en";
         document.title = useCzech
             ? "Jan Michel | IT, podnikání a kreativní portfolio"
