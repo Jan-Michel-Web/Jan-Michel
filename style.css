@@ -599,6 +599,10 @@ button:focus-visible {
     background: linear-gradient(125deg, #164a4a, #1d777c 55%, #78c2b7);
 }
 
+.project-media-praxetrack {
+    background: linear-gradient(125deg, #153a55, #176b82 55%, #5ab6b0);
+}
+
 .project-media-has-image {
     background: #f2f5fa;
 }
