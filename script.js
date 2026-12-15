@@ -69,6 +69,14 @@
         "projects.java.technologies": "<strong>Technologie:</strong> Java, Maven, JUnit 5, práce se soubory",
         "projects.java.link": "Zobrazit zdrojový kód na GitHubu <span aria-hidden=\"true\">↗</span>",
 
+        "projects.praxetrack.media": "PHP · MySQL · Webová aplikace",
+        "projects.praxetrack.type": "OSOBNÍ PROJEKT · VÝVOJ S PODPOROU AI",
+        "projects.praxetrack.title": "PraxeTrack — evidence praxe a pracovní doby",
+        "projects.praxetrack.description": "Webová aplikace vytvořená s podporou AI pro evidenci praxí, pracovišť, firemních kontaktů a každodenní pracovní doby. Navrhl jsem požadavky a průběžně upravoval a testoval PHP/MySQL implementaci včetně správy účtu, relačního datového modelu, CRUD operací, serverové validace a automatického generování pracovních dnů.",
+        "projects.praxetrack.technologies": "<strong>Technologie:</strong> PHP, MySQL, JavaScript, HTML, CSS",
+        "projects.praxetrack.github": "Zobrazit zdrojový kód na GitHubu",
+        "projects.praxetrack.demo": "Otevřít funkční demo",
+
         "projects.server.media": "IT infrastruktura · Počítačové sítě",
         "projects.server.type": "STŘEDOŠKOLSKÝ PROJEKT",
         "projects.server.title": "Nastavení virtuálního serveru a sdílení souborů v síti",
